@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<!-- DOCTYPE indique au navigateur que c'est une page HTML5 -->
+
+<html lang="fr">
+<!-- La balise <html> est le conteneur de toute la page -->
+<!-- lang="fr" indique que la page est en français -->
+
+<head>
+    <!-- La section <head> contient les informations sur la page (non visibles) -->
+
+    <!-- Encodage des caractères : permet d'afficher les accents français -->
+    <meta charset="UTF-8">
+
+    <!-- Rend la page responsive (s'adapte aux mobiles et tablettes) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Le titre affiché dans l'onglet du navigateur -->
+    <title>Mon Premier Site Web</title>
+
+    <!-- Lien vers notre fichier de styles CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- La section <body> contient tout ce qui est visible sur la page -->
+
+    <!-- Conteneur principal qui centre tout le contenu -->
+    <div class="conteneur">
+
+        <!-- Titre principal de la page (h1 = titre le plus important) -->
+        <h1>Bienvenue sur mon site ! 🎉</h1>
+
+        <!-- Sous-titre (h2 = titre secondaire) -->
+        <h2>Mon Premier Projet de Code</h2>
+
+        <!-- Paragraphe de présentation -->
+        <p class="description">
+            Bonjour ! Je suis en train d'apprendre à programmer.
+            Ce site est mon tout premier projet en HTML, CSS et JavaScript.
+        </p>
+
+        <!-- Section avec des informations -->
+        <div class="carte">
+            <h3>Ce que j'ai appris :</h3>
+            <!-- Liste non ordonnée (ul) avec des éléments (li) -->
+            <ul>
+                <li>📄 HTML — Structure des pages web</li>
+                <li>🎨 CSS — Design et couleurs</li>
+                <li>⚡ JavaScript — Interactions et animations</li>
+            </ul>
+        </div>
+
+        <!-- Bouton interactif — onClick appelle la fonction dans script.js -->
+        <button class="bouton" onclick="afficherMessage()">
+            Cliquez ici ! 👋
+        </button>
+
+        <!-- Zone où le message apparaîtra (vide au départ) -->
+        <p id="message"></p>
+
+    </div>
+
+    <!-- Lien vers notre fichier JavaScript (placé en bas pour charger après le HTML) -->
+    <script src="script.js"></script>
+</body>
+
+</html>

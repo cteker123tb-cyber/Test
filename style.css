@@ -1,0 +1,173 @@
+/* ================================
+   STYLE.CSS — Le design de la page
+   ================================ */
+
+/* --- Style général de la page --- */
+body {
+    /* Couleur de fond dégradée (du bleu foncé au violet) */
+    background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+
+    /* Hauteur minimum = 100% de la fenêtre */
+    min-height: 100vh;
+
+    /* Flexbox : permet de centrer le contenu */
+    display: flex;
+    justify-content: center; /* Centrer horizontalement */
+    align-items: center;     /* Centrer verticalement */
+
+    /* Police de caractères sans-serif (plus moderne) */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    /* Supprime les marges par défaut du navigateur */
+    margin: 0;
+    padding: 20px;
+}
+
+/* --- Conteneur principal --- */
+.conteneur {
+    /* Fond blanc légèrement transparent */
+    background: rgba(255, 255, 255, 0.95);
+
+    /* Coins arrondis */
+    border-radius: 20px;
+
+    /* Espace intérieur */
+    padding: 50px 40px;
+
+    /* Largeur maximale */
+    max-width: 600px;
+    width: 100%;
+
+    /* Centrer le texte */
+    text-align: center;
+
+    /* Ombre portée pour donner de la profondeur */
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+/* --- Titre principal (h1) --- */
+h1 {
+    /* Couleur du texte (dégradé) */
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+
+    /* Taille de la police */
+    font-size: 2.5rem;
+
+    /* Espace en bas du titre */
+    margin-bottom: 10px;
+}
+
+/* --- Sous-titre (h2) --- */
+h2 {
+    color: #555;
+    font-size: 1.3rem;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+/* --- Paragraphe de description --- */
+.description {
+    color: #666;
+    font-size: 1.1rem;
+    line-height: 1.6; /* Espacement entre les lignes */
+    margin-bottom: 30px;
+}
+
+/* --- Carte d'information --- */
+.carte {
+    /* Fond légèrement coloré */
+    background: linear-gradient(135deg, #f5f7ff, #e8ecff);
+
+    /* Bordure arrondie */
+    border-radius: 12px;
+    border-left: 4px solid #667eea; /* Ligne colorée à gauche */
+
+    /* Espacement */
+    padding: 20px 25px;
+    margin-bottom: 30px;
+
+    /* Texte aligné à gauche dans la carte */
+    text-align: left;
+}
+
+.carte h3 {
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+/* --- Liste dans la carte --- */
+.carte ul {
+    list-style: none; /* Supprime les puces par défaut */
+    padding: 0;
+    margin: 0;
+}
+
+.carte li {
+    color: #555;
+    padding: 8px 0;
+    font-size: 1rem;
+    border-bottom: 1px solid #dde;
+}
+
+/* Dernier élément de la liste : pas de bordure en bas */
+.carte li:last-child {
+    border-bottom: none;
+}
+
+/* --- Bouton interactif --- */
+.bouton {
+    /* Couleur de fond (dégradé violet-bleu) */
+    background: linear-gradient(135deg, #667eea, #764ba2);
+
+    /* Couleur du texte */
+    color: white;
+
+    /* Supprimer la bordure par défaut */
+    border: none;
+
+    /* Coins arrondis */
+    border-radius: 50px;
+
+    /* Taille et espacement */
+    padding: 15px 40px;
+    font-size: 1.1rem;
+
+    /* Curseur en forme de main au survol */
+    cursor: pointer;
+
+    /* Transition douce pour les effets */
+    transition: all 0.3s ease;
+
+    /* Ombre légère */
+    box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+}
+
+/* Effet quand la souris passe sur le bouton */
+.bouton:hover {
+    /* Légère mise à l'échelle */
+    transform: translateY(-3px);
+
+    /* Ombre plus prononcée */
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.6);
+}
+
+/* Effet quand on clique sur le bouton */
+.bouton:active {
+    transform: translateY(0);
+}
+
+/* --- Zone du message --- */
+#message {
+    margin-top: 20px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #667eea;
+    min-height: 30px; /* Réserve de l'espace même quand vide */
+
+    /* Animation d'apparition */
+    transition: opacity 0.5s ease;
+}
